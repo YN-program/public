@@ -6,9 +6,10 @@ thumbnail: ""
 categories:
   - "politics"
 tags:
-menu:
+  - ""
 main:
-  name: politics
+  name: 政治経済
+  weight: 5
 ---
 中国の食品偽装、食料品の危険性は広く知られていますが、今回また衝撃的なニュースが飛び込んできました。
 

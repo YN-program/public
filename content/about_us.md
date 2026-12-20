@@ -12,7 +12,7 @@ menu:
 
 ---
 
-医師。プログラミング歴5年。
+医師。プログラミング歴6年。
 
 学んで実践。
 
@@ -27,6 +27,8 @@ menu:
 [RAPT Blog](https://rapt-neo.com/)
 
 [RAPT理論＋α](https://rapt-plusalpha.com/)
+
+[RAPT理論＋α 2nd](https://rapt-plusalpha-2nd.com/)
 
 [RAPT氏の Instagram](https://www.instagram.com/rapt_neo/?igshid=r3tk4tb66br1)
 
